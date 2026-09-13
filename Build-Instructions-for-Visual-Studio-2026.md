@@ -8,8 +8,7 @@ The xlOil solution is currently configured for MSVC v143 build tools (Visual Stu
 
 MSVC v143 build tools need to be installed separately via Visual Studio Installer.
 
-
-
+<img width="681" height="267" alt="msvc_v143_buildtools" src="https://github.com/user-attachments/assets/0530af6c-927c-40a5-82fa-9013c0b59cf7" />
 
 As per [this post](https://stackoverflow.com/questions/72573273/the-build-tools-for-v143-cannot-be-found-build-tool-installed-using-correct), the installation needs to be done via the `Individual components` tab. The installation via the checkbox under `Installation details` does not work.
 
